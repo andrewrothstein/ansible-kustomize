@@ -1,6 +1,6 @@
 ---
 # defaults file for kustomize
-kustomize_ver: v5.5.0
+kustomize_ver: v5.8.3
 kustomize_mirror: https://github.com/kubernetes-sigs/kustomize/releases/download
 kustomize_arch_map:
   aarch64: arm64
@@ -363,3 +363,101 @@ kustomize_checksums:
     linux_ppc64le: sha256:dd277cdd596a77bb89cddf9c4d2056cd60dfdaabe3e9d6b48d0b1c193e3939af
     # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.5.0/kustomize_v5.5.0_linux_s390x.tar.gz
     linux_s390x: sha256:37dcd2429ef93886319b39671071b2e1c5307993cdb6a5c097cfefc97177d296
+  # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.6.0/checksums.txt
+  v5.6.0:
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.6.0/kustomize_v5.6.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:3432be97f9fb4899148bf2485ccf9080e5e7702758eb16c92cd2f2f335e12a03
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.6.0/kustomize_v5.6.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:791d9497d2973d4af17c9c0c2b3991ce82e61d1a2bf79f4ef78dd9dce25a6d3d
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.6.0/kustomize_v5.6.0_linux_amd64.tar.gz
+    linux_amd64: sha256:54e4031ddc4e7fc59e408da29e7c646e8e57b8088c51b84b3df0864f47b5148f
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.6.0/kustomize_v5.6.0_linux_arm64.tar.gz
+    linux_arm64: sha256:ad8ab62d4f6d59a8afda0eec4ba2e5cd2f86bf1afeea4b78d06daac945eb0660
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.6.0/kustomize_v5.6.0_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:377ac4cc7d1536aeba6c34e9407bcd0ba48193bc1c3fdb6cc69bcade583e5fa7
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.6.0/kustomize_v5.6.0_linux_s390x.tar.gz
+    linux_s390x: sha256:e633bddd040a1d1acedac655044c2d2bcbba048481662ff6035ea1205ee9a869
+  # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.0/checksums.txt
+  v5.7.0:
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.0/kustomize_v5.7.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:277a7401f969ce3945e8f0ff8b0cce6f4353854db1ff89ba070001e3246e7f22
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.0/kustomize_v5.7.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:c0dac68dc7870e1f673ae4d8fb554df971e0b9b9f0affc4be4c0852f62d0796e
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.0/kustomize_v5.7.0_linux_amd64.tar.gz
+    linux_amd64: sha256:0d98f06d6d2c2c0ff8923cc136a517af74aaa187f1b9f3e17ff370d0625ede84
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.0/kustomize_v5.7.0_linux_arm64.tar.gz
+    linux_arm64: sha256:744bb1bc1854b6634dea9eaf6db2f401a734ed25d6837baa6f91157d79c27d5e
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.0/kustomize_v5.7.0_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:752e750d5f349156ea228ae01cf57be22e6cc29f0f05748a1bca7fa870393561
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.0/kustomize_v5.7.0_linux_s390x.tar.gz
+    linux_s390x: sha256:64898beb154a111c1a98f8cff066fdfa866c4c73505e9a9b5fa6ec39f0292558
+  # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.1/checksums.txt
+  v5.7.1:
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.1/kustomize_v5.7.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:4a0dff80c5644df6bc8f51b342842969004cb6ba5f94dddaabbea7483493273d
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.1/kustomize_v5.7.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:073e9d16d5a235e2ff83e62d6b76edb5d962adbc33be1e4860c4b3f1f39b33b9
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.1/kustomize_v5.7.1_linux_amd64.tar.gz
+    linux_amd64: sha256:ea375e7372f9aa029129d4b2d16c66b7750b7f1213c4f66f910d981c895818d8
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.1/kustomize_v5.7.1_linux_arm64.tar.gz
+    linux_arm64: sha256:4261a040217df3bd6896597c3986d1465925726e4f22a945304b5233a4dcdbda
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.1/kustomize_v5.7.1_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:56b6fbf549080b14ddc738f10a05f78cbc5511cd7ab2014d9eb85f52bb4b7263
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.7.1/kustomize_v5.7.1_linux_s390x.tar.gz
+    linux_s390x: sha256:b1eee427af74f3bb53d96e3ba94d5cc7484a35bb1af1495488bc684d60df4488
+  # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.0/checksums.txt
+  v5.8.0:
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.0/kustomize_v5.8.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:2deaa6f96450c0b3204cccd9f159a22278eb6cf85ad545d212d608d2428aeb57
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.0/kustomize_v5.8.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:d098f62ecda500c752303163838af823f947d245927f3000b629199c1eeeae0f
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.0/kustomize_v5.8.0_linux_amd64.tar.gz
+    linux_amd64: sha256:4dfa8307358dd9284aa4d2b1d5596766a65b93433e8fa3f9f74498941f01c5ef
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.0/kustomize_v5.8.0_linux_arm64.tar.gz
+    linux_arm64: sha256:a4f48b4c3d4ca97d748943e19169de85a2e86e80bcc09558603e2aa66fb15ce1
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.0/kustomize_v5.8.0_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:4352a29912b6a15688598ec192e79b841ee8b128ba411592d1de68b585009ec7
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.0/kustomize_v5.8.0_linux_s390x.tar.gz
+    linux_s390x: sha256:f7be07697c1ba872ff4e99806ac9a86faa7029e108a24ccfa7b47c04c1cc9c0d
+  # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.1/checksums.txt
+  v5.8.1:
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.1/kustomize_v5.8.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ee7cf0c1e3592aa7bb66ba82b359933a95e7f2e0b36e5f53ed0a4535b017f2f8
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.1/kustomize_v5.8.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:8886f8a78474e608cc81234f729fda188a9767da23e28925802f00ece2bab288
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.1/kustomize_v5.8.1_linux_amd64.tar.gz
+    linux_amd64: sha256:029a7f0f4e1932c52a0476cf02a0fd855c0bb85694b82c338fc648dcb53a819d
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.1/kustomize_v5.8.1_linux_arm64.tar.gz
+    linux_arm64: sha256:0953ea3e476f66d6ddfcd911d750f5167b9365aa9491b2326398e289fef2c142
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.1/kustomize_v5.8.1_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:87ffa6d248d6baceb35463042da354a317bfd3ee49afc7f9850c05c36319c708
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.1/kustomize_v5.8.1_linux_s390x.tar.gz
+    linux_s390x: sha256:12df0fcec017a82b41d87b85c53263ae9657740b130eba42381bae3495521c9b
+  # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.2/checksums.txt
+  v5.8.2:
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.2/kustomize_v5.8.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:1ee90e851535f13b21b5fb69a24a6e843da13ca7aa52538e345ce7c15471ef47
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.2/kustomize_v5.8.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:4ce452c096a4005be16ddc02129255830d1d6605ffe3693699c72a1b2be48658
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.2/kustomize_v5.8.2_linux_amd64.tar.gz
+    linux_amd64: sha256:06af0a202c2b831207d0173f9c9cdb1b30abceca0747cb3fbb72792d26055c95
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.2/kustomize_v5.8.2_linux_arm64.tar.gz
+    linux_arm64: sha256:0991957191951cb7dddd142403b5bb98a1fcd6378ba0079dddc1e2c309080a7f
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.2/kustomize_v5.8.2_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:f7254ee8171492fe3109564077618a7f0326540c351ce6840e5654d7f5e59288
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.2/kustomize_v5.8.2_linux_s390x.tar.gz
+    linux_s390x: sha256:4bf0b4d60cf3a505f6d46b9a05990af499c884736cd30afa7fc7c4b533c1a29f
+  # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.3/checksums.txt
+  v5.8.3:
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.3/kustomize_v5.8.3_darwin_amd64.tar.gz
+    darwin_amd64: sha256:d08fb85846c3d977f0e2a66e7ff45f1b5264c294685e5e726e1a8bdfe0da8dee
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.3/kustomize_v5.8.3_darwin_arm64.tar.gz
+    darwin_arm64: sha256:4cbb08e209d8fff47cd60bfb6407daaf5ee699f9b9295849a1065024fac2d1ef
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.3/kustomize_v5.8.3_linux_amd64.tar.gz
+    linux_amd64: sha256:cb9e31198d3f63b44848bd0afc4c8efc56e6cfef9c93a4a39a211940e6decd61
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.3/kustomize_v5.8.3_linux_arm64.tar.gz
+    linux_arm64: sha256:9867b76482cfc6d25b546abc1d2b5a32bd137505aba640649b4b378f64f6d68f
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.3/kustomize_v5.8.3_linux_ppc64le.tar.gz
+    linux_ppc64le: sha256:ff2f0b1f90cca3c14aae949d755c4796f4307d7cdb7bc6b7375044caf15814cb
+    # https://github.com/kubernetes-sigs/kustomize/releases/download/kustomize%2Fv5.8.3/kustomize_v5.8.3_linux_s390x.tar.gz
+    linux_s390x: sha256:b3f3bea8f941cae63d7fcd358dabc886498ba85ed628ff5a3b21da62e52d9db7
